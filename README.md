@@ -15,6 +15,13 @@
 
 I am a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning. I enjoy problem solving and software development, and I am seeking an internship where I can apply my skills to real-world problems.
 
+<!-- Upload your project code, then delete this line and the closing line below to show this section
+## Featured Project
+
+### [Financial Risk Analysis System](https://github.com/Bindhuvarshitha/Financial-Risk-Analysis-System)
+Financial risk analysis and rule-based fraud detection system.
+-->
+
 ## Technical Skills
 
 | Area | Skills |
@@ -42,13 +49,3 @@ I am a Computer Science Engineering student specializing in Artificial Intellige
 ## Soft Skills
 
 Communication (English, Telugu), Teamwork, Leadership, Presentation
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Bindhuvarshitha&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Bindhuvarshitha&theme=tokyonight" alt="Languages used" />
-
-</div>
