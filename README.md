@@ -42,5 +42,13 @@ I am a Computer Science Engineering student specializing in Artificial Intellige
 ## Soft Skills
 
 Communication (English, Telugu), Teamwork, Leadership, Presentation
-````
 
+## GitHub Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Bindhuvarshitha&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Bindhuvarshitha&theme=tokyonight" alt="Languages used" />
+
+</div>
