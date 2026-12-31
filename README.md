@@ -57,14 +57,11 @@ class BindhuVarshitha:
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=Bindhuvarshitha&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME&theme=tokyonight" alt="Languages used" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Bindhuvarshitha&theme=tokyonight" alt="Languages used" />
 
 </div>
-
----
-
 <div align="center">
 
 💡 *Always learning, always building.* Let's connect!
